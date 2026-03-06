@@ -1,0 +1,34 @@
+{
+  "name": "audit-log",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "append",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": { "type": "string" },
+          "record": {}
+        },
+        "required": ["action"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "queryRecent",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "limit": { "type": "integer", "minimum": 1, "maximum": 500, "default": 50 } },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

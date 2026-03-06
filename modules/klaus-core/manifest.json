@@ -1,0 +1,160 @@
+{
+  "name": "klaus-core",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "add_client",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "nome": { "type": "string" },
+          "telefone": { "type": "string" },
+          "empresa": { "type": "string" },
+          "status": { "type": "string", "enum": ["Lead", "Interessado", "Desqualificado"] },
+          "observacoes": { "type": "string" }
+        },
+        "required": ["nome", "telefone"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "add_budget",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "cliente": { "type": "string" },
+          "servico": { "type": "string" },
+          "valor": { "type": "number" },
+          "company": { "type": "string" },
+          "contato": { "type": "string" },
+          "canal": { "type": "string" }
+        },
+        "required": ["cliente", "servico", "valor"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "add_transaction",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "tipo": { "type": "string", "enum": ["Entrada", "Saida", "Receber", "Pagar", "Saída"] },
+          "valor": { "type": "number" },
+          "descricao": { "type": "string" },
+          "empresa": { "type": "string" }
+        },
+        "required": ["tipo", "valor", "descricao", "empresa"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "add_event",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "date": { "type": "string" },
+          "time": { "type": "string" },
+          "company": { "type": "string" }
+        },
+        "required": ["title", "date", "time"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_finance_summary",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "empresa": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_recent_clients",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50, "default": 5 }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_templates",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "company": { "type": "string" },
+          "docType": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "send_template",
+      "perm": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "templateId": { "type": "string" },
+          "to": { "type": "string" },
+          "caption": { "type": "string" }
+        },
+        "required": ["templateId", "to"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "decide_budget",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "action": { "type": "string", "enum": ["Aprovado", "Recusado"] }
+        },
+        "required": ["id", "action"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_data",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "set_data",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "data": {}
+        },
+        "required": ["data"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ]
+}

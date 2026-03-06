@@ -1,0 +1,25 @@
+{
+  "name": "web-search-stub",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "search",
+      "perm": "net:external",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "topK": { "type": "integer", "minimum": 1, "maximum": 20, "default": 5 }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

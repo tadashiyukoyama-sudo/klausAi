@@ -1,0 +1,46 @@
+{
+  "name": "memory-kv",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "get",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "key": { "type": "string" } },
+        "required": ["key"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "set",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "key": { "type": "string" }, "value": {} },
+        "required": ["key", "value"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "delete",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "key": { "type": "string" } },
+        "required": ["key"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "prefix": { "type": "string" } },
+        "additionalProperties": false
+      }
+    }
+  ]
+}
+

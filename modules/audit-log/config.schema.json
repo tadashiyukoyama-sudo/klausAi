@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "title": "Audit Log Config",
+  "properties": {
+    "filePath": { "type": "string", "title": "File Path (relative to storage)", "default": "audit/audit.jsonl" },
+    "maxLines": { "type": "integer", "title": "Max Lines", "minimum": 1, "default": 5000 }
+  },
+  "required": ["filePath", "maxLines"],
+  "additionalProperties": false
+}
+

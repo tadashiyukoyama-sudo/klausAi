@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "title": "WhatsApp Master Config",
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Enabled",
+      "default": true
+    },
+    "authPath": {
+      "type": "string",
+      "title": "Auth Path",
+      "default": "/data/.wwebjs_auth"
+    },
+    "masterJid": {
+      "type": "string",
+      "title": "Master JID",
+      "default": "5511961240197@c.us"
+    },
+    "headless": {
+      "type": "boolean",
+      "title": "Puppeteer headless",
+      "default": true
+    },
+    "chromePath": {
+      "type": "string",
+      "title": "Chrome executable path"
+    }
+  },
+  "required": ["enabled", "authPath", "masterJid", "headless"],
+  "additionalProperties": false
+}

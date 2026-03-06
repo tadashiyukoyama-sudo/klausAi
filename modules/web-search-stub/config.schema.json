@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "title": "Web Search (Stub) Config",
+  "properties": {
+    "mode": { "type": "string", "title": "Mode", "enum": ["stub"], "default": "stub" },
+    "todo": {
+      "type": "string",
+      "title": "TODO",
+      "default": "Replace stub with a real provider (SerpAPI, Bing, Brave, etc.)."
+    }
+  },
+  "required": ["mode"],
+  "additionalProperties": false
+}
+

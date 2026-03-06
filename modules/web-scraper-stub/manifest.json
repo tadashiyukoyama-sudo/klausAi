@@ -1,0 +1,32 @@
+{
+  "name": "web-scraper-stub",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "fetchPage",
+      "perm": "net:external",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "url": { "type": "string" } },
+        "required": ["url"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "extractText",
+      "perm": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "html": { "type": "string" } },
+        "required": ["html"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

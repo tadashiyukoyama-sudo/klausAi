@@ -1,0 +1,7 @@
+version: 0.1.0
+steps:
+  - name: greeting
+    action: respond
+    input:
+      text: "Hello! This is an example agent workflow."
+

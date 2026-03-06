@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "title": "Gemini LLM Config",
+  "properties": {
+    "apiKey": { "type": "string", "title": "API Key" },
+    "baseUrl": {
+      "type": "string",
+      "title": "Base URL",
+      "default": "https://generativelanguage.googleapis.com/v1beta"
+    },
+    "model": { "type": "string", "title": "Model", "default": "gemini-1.5-flash" },
+    "timeoutMs": { "type": "integer", "title": "Timeout (ms)", "minimum": 1000, "default": 30000 }
+  },
+  "required": ["apiKey", "baseUrl", "model", "timeoutMs"],
+  "additionalProperties": false
+}
+

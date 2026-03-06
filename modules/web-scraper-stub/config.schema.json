@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "title": "Web Scraper (Stub) Config",
+  "properties": {
+    "mode": { "type": "string", "title": "Mode", "enum": ["stub", "live"], "default": "stub" },
+    "maxBytes": { "type": "integer", "title": "Max Bytes", "minimum": 1024, "default": 200000 },
+    "userAgent": { "type": "string", "title": "User-Agent", "default": "AgentOS-LocalDev/0.1" }
+  },
+  "required": ["mode", "maxBytes", "userAgent"],
+  "additionalProperties": false
+}
+

@@ -1,0 +1,24 @@
+{
+  "name": "template-echo",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "echo",
+      "perm": "local",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string" }
+        },
+        "required": ["text"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

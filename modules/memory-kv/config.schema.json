@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "title": "KV Memory Config",
+  "properties": {
+    "namespace": { "type": "string", "title": "Namespace", "default": "default" }
+  },
+  "required": ["namespace"],
+  "additionalProperties": false
+}
+

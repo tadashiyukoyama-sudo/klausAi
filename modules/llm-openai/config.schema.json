@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "title": "OpenAI LLM Config",
+  "properties": {
+    "apiKey": { "type": "string", "title": "API Key" },
+    "baseUrl": { "type": "string", "title": "Base URL", "default": "https://api.openai.com/v1" },
+    "model": { "type": "string", "title": "Model", "default": "gpt-4o-mini" },
+    "apiStyle": {
+      "type": "string",
+      "title": "API Style",
+      "enum": ["responses", "chat_completions"],
+      "default": "responses"
+    },
+    "timeoutMs": { "type": "integer", "title": "Timeout (ms)", "minimum": 1000, "default": 30000 }
+  },
+  "required": ["apiKey", "baseUrl", "model", "apiStyle", "timeoutMs"],
+  "additionalProperties": false
+}
+

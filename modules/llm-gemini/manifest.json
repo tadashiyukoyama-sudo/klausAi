@@ -1,0 +1,25 @@
+{
+  "name": "llm-gemini",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "chat",
+      "perm": "net:external",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input": { "type": "string" },
+          "system": { "type": "string" }
+        },
+        "required": ["input"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

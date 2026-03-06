@@ -1,0 +1,13 @@
+node_modules/
+.data/
+clean/
+logs/
+*.log
+
+# workspace build artifacts
+web/dist/
+
+# local env and secrets
+.env
+.env.local
+.wwebjs_auth/

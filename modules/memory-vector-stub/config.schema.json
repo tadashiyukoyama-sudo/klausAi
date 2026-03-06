@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "title": "Vector Memory (Stub) Config",
+  "properties": {
+    "backend": {
+      "type": "string",
+      "title": "Backend",
+      "enum": ["stub", "pinecone", "weaviate"],
+      "default": "stub"
+    },
+    "apiKey": { "type": "string", "title": "API Key (for non-stub backends)" },
+    "indexName": { "type": "string", "title": "Index Name", "default": "default" }
+  },
+  "required": ["backend", "indexName"],
+  "additionalProperties": false
+}
+

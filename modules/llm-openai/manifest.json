@@ -1,0 +1,26 @@
+{
+  "name": "llm-openai",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "chat",
+      "perm": "net:external",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input": { "type": "string", "title": "User input" },
+          "system": { "type": "string", "title": "System instruction" },
+          "temperature": { "type": "number", "minimum": 0, "maximum": 2, "default": 0.7 }
+        },
+        "required": ["input"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

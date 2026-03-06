@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "title": "Template Echo Config",
+  "properties": {
+    "prefix": { "type": "string", "title": "Prefix", "default": "Echo:" },
+    "uppercase": { "type": "boolean", "title": "Uppercase", "default": false }
+  },
+  "required": ["prefix", "uppercase"],
+  "additionalProperties": false
+}
+

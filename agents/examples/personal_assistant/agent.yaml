@@ -1,0 +1,10 @@
+name: personal_assistant
+version: 0.1.0
+description: Example config-only agent (no code).
+defaults:
+  tenantId: local
+tools:
+  - llm-openai.chat
+  - memory-kv.set
+  - memory-kv.get
+

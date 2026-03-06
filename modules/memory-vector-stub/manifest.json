@@ -1,0 +1,51 @@
+{
+  "name": "memory-vector-stub",
+  "version": "0.1.0",
+  "tools": [
+    {
+      "name": "upsert",
+      "perm": "storage:write",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string" },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": { "type": "string" },
+                "text": { "type": "string" },
+                "metadata": {}
+              },
+              "required": ["id", "text"],
+              "additionalProperties": true
+            }
+          }
+        },
+        "required": ["items"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "query",
+      "perm": "storage:read",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "namespace": { "type": "string" },
+          "query": { "type": "string" },
+          "topK": { "type": "integer", "minimum": 1, "maximum": 50, "default": 5 }
+        },
+        "required": ["query"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "selfTest",
+      "perm": "local",
+      "inputSchema": { "type": "object", "properties": {}, "additionalProperties": false }
+    }
+  ]
+}
+

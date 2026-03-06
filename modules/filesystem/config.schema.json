@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "title": "Filesystem Config (Sandboxed)",
+  "description": "Sandboxed to AgentOS storage (.data/storage).",
+  "properties": {
+    "rootSubdir": { "type": "string", "title": "Root Subdirectory", "default": "fsroot" },
+    "allowWrite": { "type": "boolean", "title": "Allow Write", "default": false },
+    "maxBytes": { "type": "integer", "title": "Max Bytes (read/write)", "minimum": 1, "default": 1048576 }
+  },
+  "required": ["rootSubdir", "allowWrite", "maxBytes"],
+  "additionalProperties": false
+}
+

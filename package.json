@@ -1,0 +1,19 @@
+{
+  "name": "agentos",
+  "private": true,
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev:server": "npm -w @agentos/server run dev",
+    "dev:web": "npm -w @agentos/web run dev",
+    "dev": "node dev.js",
+    "build": "npm -w @agentos/web run build",
+    "start": "npm -w @agentos/server run start",
+    "start:railway": "npm run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

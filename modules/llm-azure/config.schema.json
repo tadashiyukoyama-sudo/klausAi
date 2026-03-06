@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "title": "Azure OpenAI Config",
+  "properties": {
+    "endpoint": { "type": "string", "title": "Endpoint (https://<resource>.openai.azure.com)" },
+    "apiKey": { "type": "string", "title": "API Key" },
+    "deployment": { "type": "string", "title": "Deployment Name" },
+    "apiVersion": { "type": "string", "title": "API Version", "default": "2024-06-01" },
+    "timeoutMs": { "type": "integer", "title": "Timeout (ms)", "minimum": 1000, "default": 30000 }
+  },
+  "required": ["endpoint", "apiKey", "deployment", "apiVersion", "timeoutMs"],
+  "additionalProperties": false
+}
+

@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "title": "Scheduler Config",
+  "properties": {
+    "allowToolExecution": { "type": "boolean", "title": "Allow executing tools", "default": false },
+    "maxDelayMs": { "type": "integer", "title": "Max Delay (ms)", "minimum": 0, "default": 86400000 }
+  },
+  "required": ["allowToolExecution", "maxDelayMs"],
+  "additionalProperties": false
+}
+

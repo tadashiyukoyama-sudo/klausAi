@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "title": "Klaus Core Config",
+  "properties": {
+    "dbFile": {
+      "type": "string",
+      "title": "DB file under AgentOS storage",
+      "default": "klaus/db.json"
+    },
+    "activeProvider": {
+      "type": "string",
+      "title": "Active LLM Provider",
+      "enum": ["azure", "openai", "gemini"],
+      "default": "azure"
+    },
+    "masterJid": {
+      "type": "string",
+      "title": "Master WhatsApp JID",
+      "default": "5511961240197@c.us"
+    }
+  },
+  "required": ["dbFile", "activeProvider", "masterJid"],
+  "additionalProperties": false
+}
